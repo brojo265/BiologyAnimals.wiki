@@ -1,8 +1,7 @@
 Welcome to the BiologyAnimals wiki!
 <!DOCTYPE html>
 <html>
-<head>
-<title>HOME</title>  
+<head>  
 </head>
 <body>
 <h1>HOME</h1>   
